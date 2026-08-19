@@ -3,11 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+     <link rel="stylesheet" href="./css/styles.css" />
     <title>Document</title>
   </head>
   <body>
-    <nav>
+    <nav class="navbar" id="navbarr">
       <ul>
+        <li id="logo"><a href="index.html"><img src="./images/logo.png" alt="Dennis logo " width="80px"></a></li>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About Me</a></li>
         <li><a href="./projects.html">Projects</a></li>
@@ -15,23 +21,42 @@
         
       </ul>
     </nav>
-    <h1>Contact me</h1>
-    <P><em><strong> I am always curious to hear from you hit me up on the following</strong></em></P>
+    <h1 id="contact-heading">Contact me</h1>
+    <P id="contact-paragraph"><em>Hey There! for Compliments/Complains or Opportunities hit me up, I shall respond shortly </em></P>
 
-    <h2>Social Media</h2>
-    <ul>
-        <li><a href="https://www.facebook.com/profile.php?viewas=&id=61583962362309&show_switched_toast=false&show_switched_tooltip=false&is_tour_dismissed=false&is_tour_completed=false&show_podcast_settings=false&show_community_review_changes=false&should_open_composer=false&badge_type=NEW_MEMBER&show_community_rollback_toast=false&show_community_rollback=false&show_follower_visibility_disclosure=false&bypass_exit_warning=true" target="_blank" rel="noopener norefferer">Facebook</a></li>
-      </li>
-        <li><a href="https://x.com/markDennis2015" target="_blank" rel="noopener norefferer">Twitter</a></li>
-      </li>
-        <li><a href="https://www.linkedin.com/in/dennis-maina-a0206319b/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BqOu9bhg8ThmCkMbNwqNdeg%3D%3D" target="_blank" rel="noopener norefferer">linkedin</a></li>
-        
-    </ul>
-    
-    <h2>Email</h2>
-    <li><a href="mailto:deniskamau24@gmail.com" target="_blank">deniskamau24@gmail.com </a></li>
+    <form id="contact-form">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required />
 
-    <h2>Telephone</h2>
-    <li><a href="tel:+254722875834">+254 722 875 834</a></li>
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  
+    <table id="contact-table">
+      <thead>
+        <th><i class="fa-solid fa-globe"></i> Social Media</th>
+        <th><i class="fa-solid fa-envelope"></i> Email</th>
+        <th ><i class="fa-solid fa-phone"></i> Telephone</th>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="3"><li><a href="https://www.linkedin.com/in/dennis-maina-a0206319b/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BqOu9bhg8ThmCkMbNwqNdeg%3D%3D" target="_blank" rel="noopener norefferer"><i class="fa-brands fa-linkedin"></i>LinkedIn</a></li>
+            <li><a href="https://x.com/markDennis2015" target="_blank" rel="noopener norefferer"><i class="fa-brands fa-x-twitter"></i>Twitter</a></li>
+            <li><a href="https://www.facebook.com/profile.php?viewas=&id=61583962362309&show_switched_toast=false&show_switched_tooltip=false&is_tour_dismissed=false&is_tour_completed=false&show_podcast_settings=false&show_community_review_changes=false&should_open_composer=false&badge_type=NEW_MEMBER&show_community_rollback_toast=false&show_community_rollback=false&show_follower_visibility_disclosure=false&bypass_exit_warning=true" target="_blank" rel="noopener norefferer"><i class="fa-brands fa-facebook"></i>Facebook</a></li>
+          </td>
+          <td><li><a href="mailto:deniskamau24@gmail.com" target="_blank">deniskamau24@gmail.com </a></li></td>
+          <td><li><a href="tel:+254722875834">+254 722 875 834</a></li></td>
+        </tr>
+      </tbody>
+    </table>
+    <hr>
+    <div class="footer">
+      I build practical solutions by combining technology, data and
+      creativity</div>
   </body>
 </html>

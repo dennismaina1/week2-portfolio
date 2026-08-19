@@ -3,21 +3,49 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+
     <title>Dennis Portfolio</title>
   </head>
   <body>
-    <nav>
+    <nav class="navbar" id="navbarr">
       <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About Me</a></li>
-        <li><a href="./projects.html">Projects</a></li>
-        <li><a href="contact.html">Contact Me</a></li>
-        
+        <li id="logo">
+          <a href="index.html"
+            ><img src="./images/logo.png" alt="Dennis logo " width="80px"
+          /></a>
+        </li>
+        <li id="link">
+          <a href="index.html"><i class="fas fa-home"></i> Home</a>
+        </li>
+        <li id="link">
+          <a href="about.html"><i class="fas fa-user"></i> About Me</a>
+        </li>
+        <li id="link">
+          <a href="./projects.html"><i class="fas fa-briefcase"></i>Projects</a>
+        </li>
+        <li id="link">
+          <a href="contact.html"><i class="fas fa-envelope"></i> Contact Me</a>
+        </li>
       </ul>
     </nav>
-    <h1>Dennis Kamau Maina</h1>
-    <img src="./images/Dennis.jpg" alt="Dennis Profile Photo" width="200">
-    <h2>Data Analyst | ICT Professional | Python & R | Graphic Design</h2>
+    <div class="profile-container">
+      <div class="profile-text">
+        <h1 id="names">Dennis Kamau Maina</h1>
+
+        <h2>
+          Data Analyst | ICT Professional | Web Developer | Graphic Designer
+        </h2>
+      </div>
+
+      <div id="profile-photo">
+        <img src="./images/Dennis.jpg" alt="Dennis Profile Photo" />
+      </div>
+    </div>
     <h3>Short introduction</h3>
     <p>
       I am Dennis Maina, an ICT professional and data analyst with experience in
@@ -42,10 +70,10 @@
     <p>Python | R | SQL | Machine Learning</p>
 
     <p>Git/Github | Linux | Graphic Design</p>
+    <hr />
 
-    <cite
-      >I build practical solutions by combining technology, data and
-      creativity</cite
-    >
+    <div class="footer">
+      I build practical solutions by combining technology, data and creativity
+    </div>
   </body>
 </html>
