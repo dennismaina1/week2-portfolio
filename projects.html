@@ -8,82 +8,103 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     />
    <link rel="stylesheet" href="./css/styles.css" />
-  <title>Document</title>
+  <title>Dennis Portfolio | Projects</title>
 </head>
 <body>
     <nav class="navbar" id="navbarr">
       <ul>
         <li id="logo-link">
-          <a href="index.html"id=logo
-            ><img src="./images/logo.png" alt="Dennis logo " 
-          /></a>
+          <a href="index.html" id="logo"
+            ><video
+              class="logo-sphere"
+              autoplay
+              muted
+              loop
+              playsinline
+              aria-label="Major MaiSH Designs rotating logo"
+            >
+              <source
+                src="/videos/spherical_logo.mp4"
+                type="video/mp4"
+              /></video
+          ></a>
         </li>
-        <li id="link">
+        <li class="link">
           <a href="index.html"><i class="fas fa-home"></i> Home</a>
         </li>
-        <li id="link">
+        <li class="link">
           <a href="about.html"><i class="fas fa-user"></i> About Me</a>
         </li>
-        <li id="link">
-          <a href="./projects.html"><i class="fas fa-briefcase"></i>Projects</a>
+        <li class="link">
+          <a href="./projects.html"><i class="fas fa-briefcase"></i> Projects</a>
         </li>
-        <li id="link">
+        <li class="link">
           <a href="contact.html"><i class="fas fa-envelope"></i> Contact Me</a>
         </li>
       </ul>
     </nav>
 
-    <h1>Sample Projects</h1>
+    <h1>My Projects</h1>
+
+    <p class="page intro">
+      A selection of projects showcasing my work in graphic design,
+    video production, data analysis, and web development.
+    </p>
 
     <h2>Graphic Design and Video editing</h2>
 
-    <h3>KALRO</h3>
-    <figure>
-      <iframe src="https://drive.google.com/file/d/1NPM7ts5v2sGkmIxiAn4YQ0KFRjVXNtMx/preview" width="640" height="360"></iframe>
-      <figcaption>KALRO VSRI Video Service Charter transcription</figcaption>
-    </figure>
+    <div class="projects-container">
+    <article class ="project-card">
+      <div class ="project-media">
+        <iframe src="https://drive.google.com/file/d/1NPM7ts5v2sGkmIxiAn4YQ0KFRjVXNtMx/preview" ></iframe>
+      </div>
+      <div class ="project-content">
+                  
+           <h3>KALRO VSRI Service Charter</h3>
+          <p class="project-description"> A video project developed to present the KALRO Veterinary Science Research Institute Service Charter in a clear and accessible visual format.</p>
+          <h4>My Roles</h4>
+          <p>Graphic Design, Content Preparation and Video Editing</p>
+          <h4>Tools</h4>
+          <p>Canva, Corel Draw, Shutterstock Videos</p>
+      </div>
     
-    <hr>
-
-    <figure>
-      <iframe src="https://drive.google.com/file/d/1CjoDUaxcwIV7jDrHkFBQFTR6-45EmK4u/preview" width="640" height="480"></iframe>
-      <figcaption> KALRO VSRI ECF vaccine delivery to farmers for use by vaccinators</figcaption>
-    </figure>
-
-    <hr>
-
+    </article>
     
+    <article class="project-card">
 
-    <h3>Planned Projects</h3>
-    <p> The below table highlights projcts planned, tools needed and proposed timelines</p>
+    <div class="project-media">
+        <iframe
+            src="https://drive.google.com/file/d/1CjoDUaxcwIV7jDrHkFBQFTR6-45EmK4u/preview"
+            title="KALRO VSRI ECF vaccine delivery video"
+            allow="autoplay" >
+        </iframe>
+    </div>
 
-    <table>
-      <thead>
-        <th >Projects</th>
-        <th>Tools Required</th>
-        <th>Timelines </th>
-      </thead>
-      <tbody>
-        <tr>
-          <td>HTML</td>
-          <td>VSCode</td>
-          <td>1 week</td>
-        </tr>
-        <tr>
-          <td>CSS</td>
-          <td>VSCode</td>
-          <td>1 week</td>
-        </tr>
-        <tr>
-          <td>Javascript</td>
-          <td>VSCode, React,nvm</td>
-          <td>2 months</td>
-        </tr>
-      </tbody>
-    </table>
+    <div class="project-content">
 
     
-      
+        <h3>ECF Vaccine Delivery to Farmers</h3>
 
+        <p class="project-description">
+            An educational video designed to communicate the ECF vaccine
+            delivery process to farmers and vaccinators.
+        </p>
+
+        <h4>My Role</h4>
+
+        <p>
+            Graphic design, visual communication and video editing.
+        </p>
+
+        <h4>Tools</h4>
+
+        <p>
+            Canva, Corel Draw, Shutterstock Videos
+        </p>
+
+    </div>
+
+</article>
+</div>
 </body>
 </html>
