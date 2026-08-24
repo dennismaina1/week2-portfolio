@@ -4,15 +4,41 @@
   box-sizing: border-box;
 }
 
+:root {
+  /* Colors */
+  --color-dark: #3e3e3e;
+  --color-gold: #ffd700;
+  --color-muted-gold: #afa841;
+  --color-red: #9d1f15;
+  --color-white: #ffffff;
+  --color-gold-hsl: hsl(51, 100%, 50%);
+
+  /* Font sizes */
+  --font-size-base: 1rem;
+  --font-size-h1: 2.5rem;
+  --font-size-h2: 1.75rem;
+  --font-size-small: 0.875rem;
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 3rem;
+  --space-nav-landscape: 160px;
+  --space-nav-potrait: 70px;
+
+  /* Borders */
+  --border-radius: 10px;
+}
 /* css for desktop version */
 body {
   margin: 0;
-  padding: 0 2rem 2rem 160px;
+  padding: 0 var(--space-xs) var(--space-xs) var(--space-nav-landscape);
   font-family:
     -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   font-size: 16px;
   line-height: 1.6;
-
+  letter-spacing: 0.02em;
   background:
     linear-gradient(
       90deg,
@@ -23,12 +49,13 @@ body {
     url(../images/MajorMaishlandscape.png);
   background-attachment: fixed;
   background-size: cover;
+
 }
 .company-logo {
   width: 100px;
   height: 100px;
   border-radius: 50%;
-  border: 2px solid #353839;
+  border: 2px solid var(--color-dark);
 }
 #contact-heading,
 #contact-paragraph {
@@ -38,7 +65,8 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin-top: 2rem;
+  max-width: 1200px;
+
 }
 
 #contact-form label {
@@ -49,28 +77,28 @@ body {
 
 #contact-form input:focus {
   outline: none;
-  border-color: #ffd700;
-  box-shadow: 0 0 8px #ffd700;
+  border-color: var(--color-gold);
+  box-shadow: 0 0 8px var(--color-gold);
 }
 #contact-form textarea:focus {
   outline: none;
-  border-color: #ffd700;
-  box-shadow: 0 0 8px #ffd700;
+  border-color: var(--color-gold);
+  box-shadow: 0 0 8px var(--color-gold-hsl);
 }
 #contact-form input[type="text"],
 #contact-form input[type="email"],
 textarea {
-  color: #ffd700;
+  color: var(--color-gold-hsl);
   width: 60%;
   padding: 0.5rem;
   margin-bottom: 1rem;
-  border: 2px solid #ffd700;
-  background-color: #353839;
+  border: 2px solid var(--color-gold);
+  background-color: var(--color-dark);
   border-radius: 5px;
 }
 #contact-form input[type="submit"]:hover {
-  background-color: #ffd700;
-  color: #353839;
+  background-color: var(--color-gold);
+  color: var(--color-dark);
 }
 
 #contact-form textarea {
@@ -78,31 +106,31 @@ textarea {
   height: 150px;
   padding: 0.5rem;
   margin-bottom: 1rem;
-  border: 1px solid #ffd700;
-  background-color: #353839;
+  border: 1px solid var(--color-gold);
+  background-color: var(--color-dark);
   border-radius: 5px;
-  border: 2px solid #ffd700;
+  border: 2px solid var(--color-gold);
   font-size: 15px;
 }
-#contact-form button {
-  padding: 0.5rem 1rem;
-  background-color: #353839;
-  color: #ffd700;
+#contact-form #submit{
+  padding: var(--space-xs) var(--space-sm);
+  background-color: var(--color-dark);
+  color: var(--color-gold);
   border: none;
   border-radius: 5px;
   cursor: pointer;
 }
 #contact-table {
-  background-color: #353839;
+  background-color: var(--color-dark);
   border-radius: 10px;
-  border: 2px solid #ffd700;
-  margin-top: 2rem;
+  border: 2px solid var(--color-gold);
+  margin-top: var(--space-lg);
   align-items: center;
   width: 60%;
-  margin-left: auto;
-  margin-right: auto;
+  max-width: 900px;
+  margin: var(--space-sm) auto 0 auto;
   text-align: left;
-  padding-left: 2rem;
+  padding-left: var(--space-xs);
   box-shadow:
     0 0 5px rgba(255, 215, 0, 0.9),
     0 0 5px rgba(255, 215, 0, 0.7),
@@ -110,7 +138,7 @@ textarea {
 }
 #contact-table th,
 #contact-table td a {
-  color: #ffd700;
+  color: var(--color-gold);
 }
 #contact-table li {
   list-style-type: none;
@@ -141,29 +169,29 @@ textarea {
 }
 .footer {
   text-align: center;
-  margin-top: 2rem;
+  margin-top: auto;
   padding: 5px;
-  color: #353839;
+  color: var(--color-dark);
 }
 
 h1 {
-  font-size: 2.5rem;
+  font-size: var(--font-size-h1);
   font-weight: 700;
-  color: #353839;
+  color: var(--color-dark);
   line-height: 1.2;
-  text-shadow: 2px 2px 4px #ffd700;
+  text-shadow: 2px 2px 4px var(--color-gold);
 }
 
 h2 {
-  font-size: 1.75rem;
+  font-size:var(--font-size-h2);
   font-weight: 600;
-  color: #afa841;
+  color: var(--color-muted-gold);
 }
 h3 {
-  color: #353839;
+  color: var(--color-dark)
 }
 h4 {
-  color: #9d1f15;
+  color: var(--color-red);
 }
 
 #navbarr {
@@ -172,10 +200,10 @@ h4 {
   left: 5px;
   bottom: 5px;
   width: 140px;
-  background-color: #353839;
-  padding: 0 2rem 0 0;
+  background-color: var(--color-dark);
+  padding: 0 0 0 0;
   border-radius: 10px;
-  border: 2px solid #ffd700;
+  border: 2px solid var(--color-gold);
 }
 #navbarr ul {
   list-style-type: none;
@@ -183,44 +211,54 @@ h4 {
   width: 100%;
 }
 #navbarr li {
-  margin-bottom: 2rem;
+  margin-bottom: var(--space-md);
   width: max-content;
 }
+
 #navbarr a {
-  color: #ffd700;
+  color: var(--color-gold);
   border-radius: 10px;
   text-decoration: none;
-  font-size: 14px;
+  font-size: var(--font-size-small);
   display: block;
   padding-right: 5px;
   padding-left: 5px;
   padding-bottom: 5px;
   align-items: left;
 }
+#navbarr a.active{
+  text-decoration: underline;
+  
+}
+
 #navbarr a:hover {
   padding: 1px 2px 1px 5px;
-  box-shadow: #ffd700 1px 2px 2px 1px;
+  box-shadow: var(--color-gold) 1px 2px 2px 1px;
   text-decoration: underline;
   border-radius: 20px;
 }
 #navbarr #logo:hover {
   box-shadow: none;
+  filter: drop-shadow(0 0 5px rgba(255, 215, 0, 1))
+    drop-shadow(0 0 12px rgba(255, 215, 0, 0.85))
+    drop-shadow(0 0 25px rgba(255, 190, 0, 0.65))
+    drop-shadow(0 0 30px rgba(255, 170, 0, 0.4));
+
 }
 #navbarr #logo video {
   width: 90px;
   border-radius: 50%;
   object-fit: cover;
   filter: drop-shadow(0 0 5px rgba(255, 215, 0, 1))
-    drop-shadow(0 0 12px rgba(255, 215, 0, 0.85))
-    drop-shadow(0 0 25px rgba(255, 190, 0, 0.65))
-    drop-shadow(0 0 40px rgba(255, 170, 0, 0.4));
+    drop-shadow(0 0 4px rgba(255, 215, 0, 0.85))
+    drop-shadow(0 0 10px rgba(255, 190, 0, 0.65))
+    drop-shadow(0 0 20px rgba(255, 170, 0, 0.4));
 }
 
 p {
-  font-size: 1rem;
-  line-height: 1.7;
+  font-size: var(--font-size-base);
   font-weight: 500;
-  color: #353839;
+  color: var(--color-dark);
   text-align: justify;
 }
 .profile-container {
@@ -235,10 +273,10 @@ p {
 
 .profile-container img {
   border-radius: 50%;
-  border: 2px solid #353839;
+  border: 2px solid var(--color-dark);
   width: 200px;
   height: 200px;
-  margin-top: 2rem;
+  margin-top: var();
   box-shadow:
     0 0 10px rgba(255, 215, 0, 0.9),
     0 0 20px rgba(255, 215, 0, 0.7),
@@ -247,15 +285,15 @@ p {
 .projects-container {
   display: flex;
   flex-direction: column;
+  max-width: 1200px;
 }
 .project-card {
   display: flex;
-  gap: 2rem;
-
-  padding: 2rem;
-  background-color: #353839;
-  border: 1px solid #ffd700;
-  border-radius: 10px;
+  gap: var(--space-sm);
+  padding: var(--space-xs);
+  background-color: var(--color-dark);
+  border: 1px solid var(--color-gold);
+  border-radius: var(--border-radius);
   margin-bottom: 5px;
 }
 .project-media {
@@ -266,30 +304,30 @@ p {
   width: 100%;
   aspect-ratio: 16 / 9;
   border: none;
-  border-radius: 8px;
+  border-radius: var(--border-radius);
 }
 .project-content {
   flex: 1;
 }
 
 .project-category {
-  color: #ffd700;
+  color: var(--color-gold);
   font-weight: bold;
   text-transform: uppercase;
   letter-spacing: 1px;
 }
 
 .project-content h3 {
-  margin-top: 0.5rem;
-  color: #ffd700;
+  margin-top: var(--space-xs);
+  color: var(--color-gold);
 }
 
 .project-content h4 {
-  color: #ffd700;
-  margin-bottom: 0.25rem;
+  color: var(--color-gold);
+  margin-bottom: var(--space-xs);
 }
 .project-content p {
-  color: #fff;
+  color: var(--color-white);
 }
 
 .project-description {
@@ -315,7 +353,7 @@ ul li {
 /*tablet version of css*/
 @media (max-width: 1080px) {
   body {
-    padding: 80px 2rem 2rem 2rem;
+    padding: var(--space-nav-potrait) var(--space-xs) 0 var(--space-md);
     background:
       linear-gradient(
         90deg,
@@ -346,11 +384,7 @@ ul li {
   .footer {
     margin-top: auto;
   }
-  h2 {
-    font-size: 1.2rem;
-    font-weight: 600;
-    color: #afa841;
-  }
+ 
   #navbarr {
     position: fixed;
     top: 0px;
@@ -360,10 +394,10 @@ ul li {
     bottom: auto;
     margin: 0;
     width: auto;
-    background-color: #353839;
-    padding: 0 2rem 0 0;
+    background-color: var(--color-dark);
+    padding: 0 var(--space-md) 0 0;
     border-radius: 10px;
-    border: 2px solid #ffd700;
+    border: 2px solid var(--color-gold);
     z-index: 1000;
   }
   #navbarr ul {
@@ -378,30 +412,35 @@ ul li {
 
   #navbarr #logo video {
     width: 40px;
-    margin-left: 1rem;
+   
   }
   .profile-container {
     flex-direction: column;
     text-align: center;
+
   }
   .projects-container {
     display: flex;
     flex-direction: column;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+   
   }
 
   .project-card {
+   
+    width: 100%;
     display: flex;
     flex-direction: column;
-    gap: 2rem;
-    width: 90%;
-    margin-left: auto;
-    margin-right: auto;
   }
   .project-media {
     flex: 1;
   }
-  /*css for Phone */
-  @media (max-width: 768px) {
+    
+}
+/*css for Phone */
+@media (max-width: 768px) {
     #contact-table {
       width: 90%;
     }
@@ -420,15 +459,21 @@ ul li {
       font-size: 12px;
     }
     h1 {
-      font-size: 2rem;
+      font-size: var();
     }
     h2 {
       font-size: 1.4rem;
     }
+     #navbarr a
+    {
+      /* display: none;*/
+    }
     #navbarr #logo video {
       width: 30px;
       margin-left: 0;
+      
     }
+
     .project-card {
       width: 100%;
     }
@@ -441,4 +486,3 @@ ul li {
       height: 150px;
     }
   }
-}
